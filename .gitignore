@@ -1,0 +1,10 @@
+rsync.sh
+__pycache__
+.DS_Store
+.idea
+backup
+data
+results
+venv
+*.txt
+*.md
